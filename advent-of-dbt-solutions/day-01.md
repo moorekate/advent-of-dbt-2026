@@ -1,8 +1,9 @@
-# Day 01 : Part 1 - The First Toast
+# Day 01 
+Part 1 - The First Toast
 
 [See here for challenge details](https://dbt-labs.github.io/advent-of-dbt/day-01.html)
 
-## Pt 01 : How many rows does the orders model have?
+## Pt 1 : How many rows does the orders model have?
 
 ### Solution
 
