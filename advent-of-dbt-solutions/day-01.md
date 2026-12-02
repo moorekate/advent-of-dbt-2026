@@ -6,7 +6,7 @@
 
 ### Solution
 
-Use `dbt show` and `--inline` to write a SQL query directly in the terminal. Use `ref` when qerying the orders table!
+Use `dbt show` and `--inline` to write a SQL query directly in the terminal. Use `ref` when querying the orders table!
 
 - make sure to `dbt build` so that the models materialize as tables, otherwise you'll get an error related to a missing orders table
 
