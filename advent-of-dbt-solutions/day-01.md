@@ -22,7 +22,7 @@ dbt show --inline "select count(distinct order_id) from {{ ref('orders') }}"
 
 ## Pt 2 : Run a compile with strict static analysis. Which line of models/marts/crumb_report.sql does the error point at?
 
-*remember to add the `crumb_report.sql` file accoding to the website directions*
+*remember to add the `crumb_report.sql` file according to the website directions*
 
 ### solution pt 1:
 
