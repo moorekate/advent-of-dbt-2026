@@ -33,6 +33,21 @@ Each daily branch is created from `solutions` and merged back into `solutions` u
 | Day | Challenge | Solution |
 | :---: | :--- | :--- |
 | 01 | The First Toast | [View solution](https://github.com/moorekate/advent-of-dbt-2026/tree/day-01) |
+| 02 | The First Toast | NULL |
+| 03 | The First Toast | NULL |
+| 04 | The First Toast | NULL |
+| 05 | The First Toast | NULL |
+| 06 | The First Toast | NULL |
+| 07 | The First Toast | NULL |
+| 08 | The First Toast | NULL |
+| 09 | The First Toast | NULL |
+| 10 | The First Toast | NULL |
+| 11 | The First Toast | NULL |
+| 12 | The First Toast | NULL |
+| 13 | The First Toast | NULL |
+| 14 | The First Toast | NULL |
+| 15 | The First Toast | NULL |
+| 16 | The First Toast | NULL |
 
 *Updated as challenges are completed.*
 
