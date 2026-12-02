@@ -1,6 +1,7 @@
-# Day 01 -- The First Toast
+# Day 01 : The First Toast
 
 [See here for challenge details](https://dbt-labs.github.io/advent-of-dbt/day-01.html)
+***
 
 ## Pt 1 : How many rows does the orders model have?
 
@@ -8,7 +9,7 @@
 
 Use `dbt show` and `--inline` to write a SQL query directly in the terminal. Use `ref` when querying the orders table!
 
-- make sure to `dbt build` so that the models materialize as tables, otherwise you'll get an error related to a missing orders table
+*Tip: make sure to `dbt build` first so that the models materialize as tables, otherwise you'll get an error related to a "missing orders table"*
 
 **command:**
 
@@ -22,9 +23,9 @@ dbt show --inline "select count(distinct order_id) from {{ ref('orders') }}"
 
 ## Pt 2 : Run a compile with strict static analysis. Which line of models/marts/crumb_report.sql does the error point at?
 
-*remember to add the `crumb_report.sql` file according to the website directions*
+*Tip: remember to add the `crumb_report.sql` file according to the website directions*
 
-### solution pt 1:
+### Solution pt 1:
 
 run `dbt compile` with `--static-analysis strict`
 
@@ -36,6 +37,6 @@ run `dbt compile` with `--static-analysis strict`
 
 **answer:** line 14
 
-### solution pt 2:
+### Solution pt 2:
 
 Fix the spelling error in the SQL. Then rerun to confirm your fix succeeds.
