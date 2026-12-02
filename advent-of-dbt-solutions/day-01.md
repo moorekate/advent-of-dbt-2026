@@ -28,12 +28,14 @@ dbt show --inline "select count(distinct order_id) from {{ ref('orders') }}"
 
 run `dbt compile` with `--static-analysis strict`
 
-dbt v2 can check your SQL before it runs anything. This is static analysis: dbt compares every column a model asks for with the columns it knows exist. By default it's relaxed about this. Switch it to strict and it checks everything, and the error names the exact spot in the file.
+**Notes on Static Analysis in dbt v2:**
+- dbt v2 can check your SQL before it runs anything! dbt compares every column a model asks for with the columns it knows exist.
+- By default it's relaxed about this. Switch it to strict and it checks everything, and the error names the exact spot in the file.
+
+**Note:** Strict static analysis requires logging into dbt (you'll need a free dbt platform account login, even though it does not require a paid dbt Cloud/platform subscription). If you don't want to bother with logging in (like me), you can run `dbt build` and it'll retutn the line the SQL error is on anyway so you can reference the number that way (cheating a little bit here, hehe).
 
 **answer:** line 14
 
 ### solution pt 2:
 
-Fix the spelling error in the SQL. Then rerun strict static analysis to confirm your fix succeeds.
-
-> **Note:** Strict static analysis requires logging into dbt (you'll need a free dbt platform account login, even though it does not require a paid dbt Cloud/platform subscription). If you don't want to bother with logging in (like me), you can run `dbt build` and it'll retutn the line the SQL error is on anyway so you can reference the number that way (cheating a little bit here, hehe).
+Fix the spelling error in the SQL. Then rerun to confirm your fix succeeds.
