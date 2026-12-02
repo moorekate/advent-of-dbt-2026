@@ -1,5 +1,4 @@
-# Day 01 
-Part 1 - The First Toast
+# Day 01 -- The First Toast
 
 [See here for challenge details](https://dbt-labs.github.io/advent-of-dbt/day-01.html)
 
