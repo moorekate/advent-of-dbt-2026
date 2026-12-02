@@ -4,11 +4,11 @@ Advent of dbt is a December 2026 puzzle calendar for people who already know dbt
 
 **Find the puzzles on the dbt Labs website:** [https://dbt-labs.github.io/advent-of-dbt/](https://dbt-labs.github.io/advent-of-dbt/).
 
-## Get started
+---
+
+### Getting started
 
 You need **dbt 2.0.13 or later** ([how to install it](https://docs.getdbt.com/docs/local/install-dbt?version=2)) and `git`.
-
----
 
 ## Navigating Solutions in this Repo
 
